@@ -1,0 +1,8 @@
+Node v22.16.0: node --check src/app.js and node --check src/translations.js returned exit code 0.
+Static file sizes in bytes:
+app.js: 3322
+index.html: 3844
+styles.css: 6212
+translations.js: 9988
+Total: 23366 bytes.
+Source review: no external asset URL, form, fetch, eval, innerHTML, authentication or embedded credentials observed in the four site files. This is not a full Git history audit.

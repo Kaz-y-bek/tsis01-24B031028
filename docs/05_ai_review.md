@@ -2,8 +2,25 @@
 
 ## Context given to the agent
 
+The project has eight semantic sections, three locales, static HTML/CSS/JS architecture, a central dictionary, privacy limitations, prescribed grading markers, and responsive/keyboard acceptance criteria. Review was based on the Version 3 archive, earlier version evidence, and the Task 01 baseline. Bolt model not visible; ChatGPT model GPT-6.2. Student review of the following decisions is pending; no teacher approval claimed.
+
 ## Review findings
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-01 |  |  |  |  |
+| R-01 | Centralize translations in one dictionary | accepted | Avoid duplicate markup and improve maintainability; all 38 keys per language verified | src/translations.js; T-01 |
+| R-02 | Respect hidden attribute and close menu on interaction | accepted | Fix persistent overlay and preserve usable navigation | src/styles.css; src/app.js; T-17 |
+| R-03 | Synchronize 1320px breakpoint with matchMedia | accepted | Fix Russian header collision and resize state | src/styles.css; src/app.js; T-09, T-17 |
+| R-04 | Initial 720px navigation threshold / claim that earlier menu fix is sufficient | corrected | It did not account for long translated labels or desktop-to-mobile state. V3 raises nav breakpoint to 1320px without changing the card grid | V2/V3 screenshots; T-09, T-17 |
+| R-05 | Add contact form (Bolt suggestion visible after initial generation) | rejected | Outside scope; would introduce unnecessary personal data collection and contradict static architecture. No form present | Initial Bolt preview screenshot; src/index.html; T-07 |
+
+## Remaining findings
+
+- Localize nav landmark aria-label (T-11). Existing visible content switches correctly but the nav accessible name is static English.
+- Contact link not yet present (T-06); do not add a private contact or invent a URL.
+- Test published HTTPS, assets, browser compatibility, manual peer testing, contrast/focus and review public identifiers before release. Chromium evidence is local/inlined, not a deployment audit.
+- Verify final repository README/AGENTS and source commit after copying Version 3. No deployment, merge approval or teacher sign-off assumed.
+
+## AI exchange evidence
+
+Initial exact prompt and initial usable source are in docs/evidence. The exchange records supplied here distinguish exact text, visible excerpts and missing transcript portions. The required six complete exchanges are not yet established: obtain the full original prompts/responses from the actual ChatGPT/Bolt conversations rather than reconstructing or inventing missing text. Student must verify the accepted/corrected/rejected decisions.
