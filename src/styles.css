@@ -288,8 +288,8 @@ li::before {
   }
 }
 
-/* Mobile menu */
-@media (max-width: 719px) {
+/* Mobile menu (below the 1320px navigation breakpoint) */
+@media (max-width: 1319px) {
   .site-header {
     padding: calc(var(--space) * 2) calc(var(--space) * 2);
     gap: calc(var(--space) * 1.5);

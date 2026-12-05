@@ -103,15 +103,19 @@
     }
   }, { passive: true });
 
-  function syncDesktopNav() {
-    if (window.innerWidth >= 720) {
+  const NAV_QUERY = "(min-width: 1320px)";
+
+  function syncNavToViewport() {
+    if (window.matchMedia(NAV_QUERY).matches) {
       navList.hidden = false;
       menuButton.setAttribute("aria-expanded", "false");
-      syncMenuLabel();
+    } else {
+      closeMenu();
     }
+    syncMenuLabel();
   }
-  window.addEventListener("resize", syncDesktopNav);
+  window.matchMedia(NAV_QUERY).addEventListener("change", syncNavToViewport);
 
   setLang(DEFAULT_LANG);
-  syncDesktopNav();
+  syncNavToViewport();
 })();
