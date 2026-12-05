@@ -9,6 +9,8 @@ stage: implementation
 Implementation of static multilingual portfolio.
 
 ## Exact prompt
+
+```text
 TSIS 01 — Iteration 1: implement the first usable personal portfolio from this approved planning baseline.
 Create a modern minimal dark-charcoal single-page site with a restrained cool accent, system fonts, generous spacing, a KZ monogram, desktop navigation and responsive mobile layout. Use ONLY plain semantic HTML, CSS and JavaScript: src/index.html, src/styles.css, src/translations.js, src/app.js (a minimal preview configuration is allowed if necessary; final src files must run directly on static hosting). No React, runtime packages, backend, database, authentication, APIs, analytics, cookies, browser storage, external assets or contact form. Do not deploy.
 Implement eight sections with matching id and data-section: intro, education, subjects, activities, projects, plans, contact, privacy. Use native anchor navigation, skip link, keyboard-visible focus, readable contrast and no horizontal overflow at 375px. Desktop: intro with monogram and two-column section cards; mobile: single column. Mobile menu data-testid="menu", aria-expanded, aria-controls, closes on selection/Escape. Keep language buttons outside menu with data-testid="lang-kk", "lang-ru", "lang-en". Default en; central dictionary, translate all visible text, navigation, accessible labels and page title; update html lang and aria-pressed. UTF-8, viewport, meaningful title, alt for any images. Use textContent, not unsafe HTML injection. No private identifiers, exact school, full name, private photos or invented achievements/projects. Use KZ for now. Contact uses translated fallback until a public link is approved. Use the text below; do not invent content. Preserve existing documentation if present. Add brief README and AGENTS instructions if missing. Report changed files, how to preview, and actual checks or limitations in under 120 words.
@@ -43,21 +45,75 @@ Content inventory (kk | ru | en):
 | interface / skip link | Негізгі мазмұнға өту | Перейти к основному содержанию | Skip to main content |
 | interface / project link | GitHub профилі | Профиль GitHub | GitHub profile |
 | interface / footer | Оқу портфолиосы | Учебное портфолио | Academic portfolio |
-
+```
 
 ## Complete response
-**Incomplete transcript — replace with actual full response before submission.**
 
-Visible excerpt from Bolt: Everything is in place and verified. All 33 translatable strings are present in all three language dictionaries, all eight sections match their data-section values, anchors resolve, and both scripts parse cleanly. Full response not captured here.
+Transcript supplied by the student from Bolt history. Visible action-counter text is retained as copied; collapsed action details are not included in the supplied transcript.
+
+```text
+I'll check the existing project structure first.
+
+
+Listed files
+.
+Empty project, so I'll build everything from scratch: the static portfolio files plus README and AGENTS docs. No Bolt Database is used since the brief explicitly requires a static, backend-free site.
+
+
+Wrote
+src/translations.js
+Now the HTML structure with all eight sections, navigation and language controls.
+
+
+Wrote
+src/index.html
+Now the stylesheet — dark charcoal theme, cool restrained accent, responsive two-column desktop grid and single-column mobile.
+
+
+Wrote
+src/styles.css
+Now the JavaScript: menu behaviour and the translation engine using textContent only.
+
+
+Wrote
+src/app.js
+Adding the README and AGENTS documentation.
+
+
+6
+0123456789
+actions taken
+All anchors resolve (#main is the main element). The dictionary includes a "close menu" string that should be used as the menu button's accessible label when open — wiring that up.
+
+
+2
+0123456789
+actions taken
+Everything is in place and verified. All 33 translatable strings are present in all three language dictionaries, all eight sections match their data-section values, anchors resolve, and both scripts parse cleanly.
+
+Report
+
+Changed files: src/index.html, src/styles.css, src/translations.js, src/app.js, plus new README.md, AGENTS.md, and a minimal package.json (optional preview convenience only; no runtime dependencies).
+
+Preview: open src/index.html directly in a browser, or run the preview script.
+
+Implemented: dark-charcoal single-page portfolio, cool accent, system fonts, KZ monogram, eight sections with matching ids and data-section, skip link, keyboard-visible focus, two-column desktop cards and single-column mobile. Mobile menu (data-testid="menu") toggles aria-expanded/aria-controls, closes on selection, Escape and outside click; language buttons stay outside the menu with aria-pressed. Default English, central dictionary updates all visible text, html lang, title and accessible labels via textContent only. Contact shows the translated fallback; no external assets, storage, analytics or backend; not deployed.
+
+Checks run: dictionary coverage, anchor resolution, JS syntax, section-id parity. Not run: real-browser rendering or 375px visual overflow, as no browser is available here.
+```
 
 ## Output used
-Initial four source files
+The initial static site: `src/index.html`, `src/styles.css`, `src/translations.js`, and `src/app.js`. The response also reported creating README, AGENTS and optional preview configuration; the existing course repository structure was retained when integrating the website.
 
 ## Problems found
-Preview required manual Vite startup; full name and mobile menu issues identified later
+- The initial preview did not start with `npm run dev` because the dev script was missing; Vite was started manually.
+- The initial site used the KZ monogram without the display name, as originally requested; the student later requested a visible name.
+- Manual mobile preview revealed that the menu could remain open and obscure content.
+- Bolt explicitly did not verify browser rendering or overflow at 375px at this stage.
 
 ## Changes made
-Initial static site
+Accepted the static architecture, eight sections and central translation dictionary as the implementation baseline. Subsequent iterations addressed the mobile menu and display-name change and added the approved GitHub contact link. These are later changes, not part of this initial exchange.
 
 ## Verification sources
-docs/evidence/initial-usable-source.zip
+- `docs/evidence/initial-usable-source.zip`
+- `docs/evidence/TSIS_Initial_Bolt_Prompt.txt`

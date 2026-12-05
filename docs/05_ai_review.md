@@ -23,8 +23,22 @@ The project has eight semantic sections, three locales, static HTML/CSS/JS archi
 
 ## AI exchange evidence
 
-Initial exact prompt and initial usable source are in docs/evidence. The exchange records supplied here distinguish exact text, visible excerpts and missing transcript portions. The required six complete exchanges are not yet established: obtain the full original prompts/responses from the actual ChatGPT/Bolt conversations rather than reconstructing or inventing missing text. Student must verify the accepted/corrected/rejected decisions.
+Initial exact prompt and initial usable source are in docs/evidence. The exchange records supplied here distinguish exact text, visible excerpts and missing transcript portions. The earlier transcript gaps have been addressed by the seven records in ai/. Four Bolt records (02, 04, 05, 07) contain the student-supplied original typed prompts and visible replies; collapsed tool-action details are not recoverable. Three ChatGPT records (01, 03, 06) transcribe the visible conversation, including the planning prompt and two attachment-only requests. These are genuine interactions; attachment-only requests are explicitly identified rather than converted into invented prompts. Interface elements are rendered as readable text. The instructor determines whether these records meet the complete-response and meaningful-exchange requirement. Student must verify the accepted/corrected/rejected decisions.
 
 ## Version 4 follow-up
 
-Student explicitly supplied and approved the public GitHub profile URL for Contact. Bolt added the localized link and navigation accessible label, retaining all eight sections and the privacy statement. Independent V4 local browser regression returned 40/40 successful observations, including all localized nav labels and Contact attributes. R-06: accepted — add approved HTTPS contact link instead of private contact data; evidence `src/index.html`, `src/translations.js`, `evidence/v4-browser-results.json`. R-07: accepted — localize navigation accessible name; evidence `src/index.html`, `evidence/v4-browser-results.json`. The original five review decisions above remain as historical review. Final live testing, teacher feedback and complete AI exchange transcripts remain unresolved. No teacher approval is claimed.
+Student explicitly supplied and approved the public GitHub profile URL for Contact. Bolt added the localized link and navigation accessible label, retaining all eight sections and the privacy statement. Independent V4 local browser regression returned 40/40 successful observations, including all localized nav labels and Contact attributes. R-06: accepted — add approved HTTPS contact link instead of private contact data; evidence `src/index.html`, `src/translations.js`, `evidence/v4-browser-results.json`. R-07: accepted — localize navigation accessible name; evidence `src/index.html`, `evidence/v4-browser-results.json`. The original five review decisions above remain as historical review. Final live testing and teacher feedback remain partly unresolved. The transcript scope and limitations are recorded above. No teacher approval is claimed.
+
+## Final source inspection (Version 4)
+
+Independent source inspection of the four exported website files after transcript recovery, with no production changes:
+
+| Area | Observation | Disposition |
+| --- | --- | --- |
+| Requirements | index.html contains eight named sections and the three language test IDs; app.js updates lang, labels and pressed state. | Confirmed in source and V4 browser log. |
+| Security | app.js uses textContent and predefined language controls, and index.html has no form or backend; external GitHub anchor uses HTTPS and noopener noreferrer. | Confirmed for inspected application code; not a complete hosting security audit. |
+| Accessibility | Skip link, keyboard Escape behavior and translated navigation landmark exist; no-JavaScript content is incomplete because many text elements are initially empty. | Confirmed source limitation; prioritize progressive enhancement after release. |
+| Maintainability | Central dictionary separates content from UI logic; CSS and JavaScript share a 1320px boundary by convention, not a single shared configuration. | Current behavior verified in prior V4 regression; preserve and test the boundary when editing either file. |
+| Licensing | Inline GitHub mark is present; its exact provenance/license has not been established by the supplied Bolt response. | Record as unresolved; verify the source or use a text-only contact link if necessary. |
+
+No new runtime pass counts are claimed by this inspection. The student should verify these observations and decision reasons before submission.
