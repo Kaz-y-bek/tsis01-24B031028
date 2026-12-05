@@ -24,3 +24,7 @@ The project has eight semantic sections, three locales, static HTML/CSS/JS archi
 ## AI exchange evidence
 
 Initial exact prompt and initial usable source are in docs/evidence. The exchange records supplied here distinguish exact text, visible excerpts and missing transcript portions. The required six complete exchanges are not yet established: obtain the full original prompts/responses from the actual ChatGPT/Bolt conversations rather than reconstructing or inventing missing text. Student must verify the accepted/corrected/rejected decisions.
+
+## Version 4 follow-up
+
+Student explicitly supplied and approved the public GitHub profile URL for Contact. Bolt added the localized link and navigation accessible label, retaining all eight sections and the privacy statement. Independent V4 local browser regression returned 40/40 successful observations, including all localized nav labels and Contact attributes. R-06: accepted — add approved HTTPS contact link instead of private contact data; evidence `src/index.html`, `src/translations.js`, `evidence/v4-browser-results.json`. R-07: accepted — localize navigation accessible name; evidence `src/index.html`, `evidence/v4-browser-results.json`. The original five review decisions above remain as historical review. Final live testing, teacher feedback and complete AI exchange transcripts remain unresolved. No teacher approval is claimed.

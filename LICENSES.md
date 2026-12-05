@@ -12,3 +12,10 @@ Status: asset register for the planned content baseline. No third-party media or
 | Course repository template | Instructor-provided TSIS 01 template | Course material owner | Course-provided for this assignment; no broader redistribution license asserted |
 
 No photos, certificates, external illustrations, icon packs, custom webfonts or third-party UI components are planned. If introduced later, record the exact source URL, owner, license and any required permission or attribution before publication. The final register must reflect actual files, not just this plan.
+
+## Version 4 asset update
+
+- GitHub profile: approved public HTTPS hyperlink; owned by the profile owner/platform.
+- Inline GitHub-shaped SVG in `src/index.html`: introduced by Bolt.new in Version 4; apparent GitHub brand mark. Exact original SVG source, rights holder and applicable reuse terms have not been verified. Do not claim an open-source license or permission without evidence; verify provenance and terms or replace the mark with a text-only link before release.
+- CSS and system fonts: no external files redistributed in the four deployable source files.
+- No other photographs or third-party visual assets are present in the deployable source. Existing planning register is historical.

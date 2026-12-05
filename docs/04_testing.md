@@ -58,3 +58,9 @@ The student supplied Bolt screenshots for the initial, second and third versions
 ## Evidence
 
 See `tests.csv`, `evidence/v3-browser-results.json`, `evidence/v3-static-checks.txt`, `evidence/v3-browser-check.py`, and the actual version 3 screenshots. The Playwright script is optional reproducibility evidence; Python Playwright and Chromium are needed to rerun it. `CHROMIUM_PATH` can override the executable location.
+
+## Version 4 retest and deployment update (6 December 2026)
+
+The preceding sections describe the historical Version 3 baseline, not current release status. Version 4 source was independently retested in Chromium 144.0.7559.96 with the same isolated inlined browser method, not via live HTTP. Node syntax checks for both scripts passed. All 40 browser observations passed, including 39 dictionary keys in each locale, 18 viewport/locale bounds checks, both eight-anchor navigation checks, menu and keyboard interactions, all three translated navigation accessible names, and all three localized Contact labels and link attributes. Link checks verified the expected HTTPS href, target and noopener; they did not navigate the live external URL. The student supplied a screenshot of the GitHub profile after activating the link in Bolt. D5 and D6 are corrected in source; live Contact confirmation remains pending. No page errors occurred in the isolated browser. See `evidence/v4-browser-results.json`, `evidence/v4-browser-log.txt` and the V4 screenshots.
+
+Hosted desktop language views and a secure-connection indicator were observed before V4. A non-identifying peer reported that the site opened and worked over Wi-Fi and mobile internet, noting Contact was missing before V4. Exact device/browser, individual test actions and V4 peer retest are not recorded. Full live console/resource audit, second-engine test, contrast measurement, repository history security audit and live transfer measurement remain incomplete. See `06_deployment.md`.

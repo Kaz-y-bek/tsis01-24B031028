@@ -1,0 +1,414 @@
+[
+  {
+    "name": "dictionary",
+    "passed": true,
+    "details": {
+      "en": 39,
+      "ru": 39,
+      "kk": 39
+    }
+  },
+  {
+    "name": "locale-en",
+    "passed": true,
+    "details": {
+      "lang": "en",
+      "title": "KZ — Academic portfolio",
+      "missing": [],
+      "aria": 0,
+      "navLabel": "Main navigation",
+      "pressed": [
+        "en"
+      ],
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ]
+    }
+  },
+  {
+    "name": "locale-ru",
+    "passed": true,
+    "details": {
+      "lang": "ru",
+      "title": "KZ — Учебное портфолио",
+      "missing": [],
+      "aria": 0,
+      "navLabel": "Основная навигация",
+      "pressed": [
+        "ru"
+      ],
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ]
+    }
+  },
+  {
+    "name": "locale-kk",
+    "passed": true,
+    "details": {
+      "lang": "kk",
+      "title": "KZ — Оқу портфолиосы",
+      "missing": [],
+      "aria": 0,
+      "navLabel": "Негізгі навигация",
+      "pressed": [
+        "kk"
+      ],
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ]
+    }
+  },
+  {
+    "name": "nav-label-en",
+    "passed": true,
+    "details": "Main navigation"
+  },
+  {
+    "name": "contact-en",
+    "passed": true,
+    "details": "GitHub profile"
+  },
+  {
+    "name": "nav-label-ru",
+    "passed": true,
+    "details": "Основная навигация"
+  },
+  {
+    "name": "contact-ru",
+    "passed": true,
+    "details": "Профиль GitHub"
+  },
+  {
+    "name": "nav-label-kk",
+    "passed": true,
+    "details": "Негізгі навигация"
+  },
+  {
+    "name": "contact-kk",
+    "passed": true,
+    "details": "GitHub профилі"
+  },
+  {
+    "name": "layout-375-en",
+    "passed": true,
+    "details": {
+      "width": 375,
+      "scroll": 375,
+      "body": 375,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-375-ru",
+    "passed": true,
+    "details": {
+      "width": 375,
+      "scroll": 375,
+      "body": 375,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-375-kk",
+    "passed": true,
+    "details": {
+      "width": 375,
+      "scroll": 375,
+      "body": 375,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-440-en",
+    "passed": true,
+    "details": {
+      "width": 440,
+      "scroll": 440,
+      "body": 440,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-440-ru",
+    "passed": true,
+    "details": {
+      "width": 440,
+      "scroll": 440,
+      "body": 440,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-440-kk",
+    "passed": true,
+    "details": {
+      "width": 440,
+      "scroll": 440,
+      "body": 440,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1024-en",
+    "passed": true,
+    "details": {
+      "width": 1024,
+      "scroll": 1024,
+      "body": 1024,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1024-ru",
+    "passed": true,
+    "details": {
+      "width": 1024,
+      "scroll": 1024,
+      "body": 1024,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1024-kk",
+    "passed": true,
+    "details": {
+      "width": 1024,
+      "scroll": 1024,
+      "body": 1024,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1319-en",
+    "passed": true,
+    "details": {
+      "width": 1319,
+      "scroll": 1319,
+      "body": 1319,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1319-ru",
+    "passed": true,
+    "details": {
+      "width": 1319,
+      "scroll": 1319,
+      "body": 1319,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1319-kk",
+    "passed": true,
+    "details": {
+      "width": 1319,
+      "scroll": 1319,
+      "body": 1319,
+      "nav": "none",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1320-en",
+    "passed": true,
+    "details": {
+      "width": 1320,
+      "scroll": 1320,
+      "body": 1320,
+      "nav": "flex",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1320-ru",
+    "passed": true,
+    "details": {
+      "width": 1320,
+      "scroll": 1320,
+      "body": 1320,
+      "nav": "flex",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1320-kk",
+    "passed": true,
+    "details": {
+      "width": 1320,
+      "scroll": 1320,
+      "body": 1320,
+      "nav": "flex",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1440-en",
+    "passed": true,
+    "details": {
+      "width": 1440,
+      "scroll": 1440,
+      "body": 1440,
+      "nav": "flex",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1440-ru",
+    "passed": true,
+    "details": {
+      "width": 1440,
+      "scroll": 1440,
+      "body": 1440,
+      "nav": "flex",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "layout-1440-kk",
+    "passed": true,
+    "details": {
+      "width": 1440,
+      "scroll": 1440,
+      "body": 1440,
+      "nav": "flex",
+      "overlap": false,
+      "controls": true
+    }
+  },
+  {
+    "name": "resize-close",
+    "passed": true,
+    "details": "desktop to mobile"
+  },
+  {
+    "name": "menu-open",
+    "passed": true,
+    "details": "visible and expanded"
+  },
+  {
+    "name": "menu-toggle-close",
+    "passed": true,
+    "details": "second click"
+  },
+  {
+    "name": "menu-escape",
+    "passed": true,
+    "details": "closed and focus restored"
+  },
+  {
+    "name": "menu-outside",
+    "passed": true,
+    "details": "clicked logo outside nav"
+  },
+  {
+    "name": "menu-scroll",
+    "passed": true,
+    "details": "scroll to 300"
+  },
+  {
+    "name": "anchors-375",
+    "passed": true,
+    "details": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "name": "anchors-1440",
+    "passed": true,
+    "details": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "name": "keyboard",
+    "passed": true,
+    "details": [
+      "skip-link",
+      "menu",
+      true
+    ]
+  },
+  {
+    "name": "keyboard-language",
+    "passed": true,
+    "details": "kk"
+  },
+  {
+    "name": "errors",
+    "passed": true,
+    "details": []
+  },
+  {
+    "name": "form-and-images",
+    "passed": true,
+    "details": {
+      "forms": 0,
+      "images": 0
+    }
+  }
+]

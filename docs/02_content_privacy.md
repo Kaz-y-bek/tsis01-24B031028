@@ -78,3 +78,7 @@ Residual risks: public pages can be copied; GitHub and hosting providers operate
 ## Contact method
 
 Proposed method: the student's existing GitHub profile, using a descriptive HTTPS link, without publishing a private email or phone number and without a contact form. The exact link and public profile contents must be reviewed by the student before enabling it. Until approved, use the translated fallback text. No visitor messages or personal data are collected by the planned application.
+
+## Version 4 publication update
+
+The student approved a public GitHub profile as the contact method; the three languages now show a localized profile label and an HTTPS link. No phone, personal email or form was added. Version 4 uses an inline GitHub-shaped SVG; the original icon source and reuse terms were not supplied by Bolt and must be checked before the final release. Earlier proposed contact fallback and pending decisions above are retained as the planning baseline. Review public profile and screenshots for unintended disclosures.

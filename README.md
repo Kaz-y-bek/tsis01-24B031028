@@ -1,17 +1,26 @@
-# TSIS #01 personal website
+# TSIS #01 — Academic portfolio
 
-## Student
+A multilingual, static personal website developed through a documented vibe-coding workflow. Version 4 adds a privacy-conscious GitHub contact link and translated navigation accessibility labels.
 
 ## Links
+- Published site: https://kz-portfolio.infinityfreeapp.com/
+- Repository: this public TSIS repository.
+- Vibe-coding platform: Bolt.new; project https://bolt.new/~/sb1-77qodecm
 
 ## Scope
+Eight sections: intro, education, subjects, activities, projects, plans, contact and privacy. Kazakh, Russian and English; responsive and keyboard-operable navigation. Plain HTML, CSS and JavaScript. No backend, authentication, database or application-level tracking.
 
 ## How to run
+Open `src/index.html` in a browser or run `python3 -m http.server 8000 --directory src` from the repository root, then open the local development address on port 8000. Only public hosting and public links must use HTTPS. For the syntax checks: `node --check src/app.js` and `node --check src/translations.js`. Optional local browser regression: `python3 docs/evidence/v4-browser-check.py` (Python Playwright and Chromium installed; set CHROMIUM_PATH if needed). The browser script inlines assets and does not test live hosting.
 
 ## Repository map
+- `src/`: four deployable website files.
+- `docs/`: requirements, privacy, design, testing, review, deployment, reflection and checkpoint records; editable diagrams and evidence.
+- `ai/`: AI exchange records, with incomplete transcripts explicitly identified.
+- `submission/`: final deliverables; do not claim the final tag exists before creating it.
 
+## Conventions and acceptance criteria
+Use semantic HTML, UTF-8, separate CSS/JS, centralized translations, safe textContent updates, eight section markers and three language test IDs. See `docs/requirements.csv` for AC-01–AC-14. Preserve menu behavior and 375 px layout. Review public content and evidence before committing. Do not commit passwords, tokens, private data, or hosting credentials.
 
-> This repository is public. Never commit passwords, tokens, test logins or private data.
-> Every hosting platform and public URL used in this project must work over HTTPS.
-
-> In submission.json, `group` must be exactly one of: `Tue, 13 - 16`, `Tue, 16 - 19`, `Thu, 14 - 17`.
+## Release status
+Version 4 source and local regression evidence are prepared. Final hosted Contact verification, full AI transcripts, teacher checkpoint evidence, final submission files and tag remain to be completed or explicitly recorded as missing.

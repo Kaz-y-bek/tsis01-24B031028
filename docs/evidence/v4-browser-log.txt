@@ -1,0 +1,41 @@
+Chromium 144.0.7559.96
+dictionary True {'en': 39, 'ru': 39, 'kk': 39}
+locale-en True {'lang': 'en', 'title': 'KZ — Academic portfolio', 'missing': [], 'aria': 0, 'navLabel': 'Main navigation', 'pressed': ['en'], 'sections': ['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy']}
+locale-ru True {'lang': 'ru', 'title': 'KZ — Учебное портфолио', 'missing': [], 'aria': 0, 'navLabel': 'Основная навигация', 'pressed': ['ru'], 'sections': ['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy']}
+locale-kk True {'lang': 'kk', 'title': 'KZ — Оқу портфолиосы', 'missing': [], 'aria': 0, 'navLabel': 'Негізгі навигация', 'pressed': ['kk'], 'sections': ['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy']}
+nav-label-en True Main navigation
+contact-en True GitHub profile
+nav-label-ru True Основная навигация
+contact-ru True Профиль GitHub
+nav-label-kk True Негізгі навигация
+contact-kk True GitHub профилі
+layout-375-en True {'width': 375, 'scroll': 375, 'body': 375, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-375-ru True {'width': 375, 'scroll': 375, 'body': 375, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-375-kk True {'width': 375, 'scroll': 375, 'body': 375, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-440-en True {'width': 440, 'scroll': 440, 'body': 440, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-440-ru True {'width': 440, 'scroll': 440, 'body': 440, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-440-kk True {'width': 440, 'scroll': 440, 'body': 440, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-1024-en True {'width': 1024, 'scroll': 1024, 'body': 1024, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-1024-ru True {'width': 1024, 'scroll': 1024, 'body': 1024, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-1024-kk True {'width': 1024, 'scroll': 1024, 'body': 1024, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-1319-en True {'width': 1319, 'scroll': 1319, 'body': 1319, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-1319-ru True {'width': 1319, 'scroll': 1319, 'body': 1319, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-1319-kk True {'width': 1319, 'scroll': 1319, 'body': 1319, 'nav': 'none', 'overlap': False, 'controls': True}
+layout-1320-en True {'width': 1320, 'scroll': 1320, 'body': 1320, 'nav': 'flex', 'overlap': False, 'controls': True}
+layout-1320-ru True {'width': 1320, 'scroll': 1320, 'body': 1320, 'nav': 'flex', 'overlap': False, 'controls': True}
+layout-1320-kk True {'width': 1320, 'scroll': 1320, 'body': 1320, 'nav': 'flex', 'overlap': False, 'controls': True}
+layout-1440-en True {'width': 1440, 'scroll': 1440, 'body': 1440, 'nav': 'flex', 'overlap': False, 'controls': True}
+layout-1440-ru True {'width': 1440, 'scroll': 1440, 'body': 1440, 'nav': 'flex', 'overlap': False, 'controls': True}
+layout-1440-kk True {'width': 1440, 'scroll': 1440, 'body': 1440, 'nav': 'flex', 'overlap': False, 'controls': True}
+resize-close True desktop to mobile
+menu-open True visible and expanded
+menu-toggle-close True second click
+menu-escape True closed and focus restored
+menu-outside True clicked logo outside nav
+menu-scroll True scroll to 300
+anchors-375 True [True, True, True, True, True, True, True, True]
+anchors-1440 True [True, True, True, True, True, True, True, True]
+keyboard True ['skip-link', 'menu', True]
+keyboard-language True kk
+errors True []
+form-and-images True {'forms': 0, 'images': 0}
