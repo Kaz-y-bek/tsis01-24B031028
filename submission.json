@@ -16,7 +16,6 @@
   "known_limitations": [
     "Static portfolio without backend, authentication or contact form.",
     "Availability depends on free hosting and DNS caching.",
-    "Hosted V4 desktop Contact verified; mobile Contact regression observed. V4.1 cache correction locally checked; deployment and live mobile retest outstanding.",
     "Live performance, full second-engine and repository history security checks incomplete.",
     "Individual teacher supervision checkpoints were not conducted.",
     "Some AI action details were not available in the supplied transcripts."

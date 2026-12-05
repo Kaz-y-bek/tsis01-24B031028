@@ -1,4 +1,4 @@
 URL: https://kz-portfolio.infinityfreeapp.com/
-Commit: v1.0 (planned, not created by this patch)
+Commit: v1.0
 Test credentials: not required
-Known limitations: static site, hosting-dependent availability, final hosted Contact verification, full AI evidence and live performance/browser checks pending.
+Known limitations: static site, hosting-dependent availability, incomplete AI transcript details, full live performance/resource and second-engine checks; targeted mobile Contact retest passed.

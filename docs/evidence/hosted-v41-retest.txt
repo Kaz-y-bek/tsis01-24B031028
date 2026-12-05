@@ -1,0 +1,5 @@
+Date: 2026-12-06 (Kazakhstan local date)
+Scope: published V4.1 mobile Contact regression.
+Evidence: hosted-v41-mobile-kk.webp shows localized Kazakh prefix and styled external-link button on the published site.
+Student confirmation after checking RU, EN, KK and the link: “Всё работает на трёх языках, ссылка открывается” (All three languages work; the link opens).
+Result: PASS for the targeted Contact regression, based on the screenshot and student manual report. No independent live network audit, transfer measurement or full second-engine regression was performed.
