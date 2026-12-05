@@ -19,3 +19,7 @@ No photos, certificates, external illustrations, icon packs, custom webfonts or 
 - Inline GitHub-shaped SVG in `src/index.html`: introduced by Bolt.new in Version 4; apparent GitHub brand mark. Exact original SVG source, rights holder and applicable reuse terms have not been verified. Do not claim an open-source license or permission without evidence; verify provenance and terms or replace the mark with a text-only link before release.
 - CSS and system fonts: no external files redistributed in the four deployable source files.
 - No other photographs or third-party visual assets are present in the deployable source. Existing planning register is historical.
+
+## V4.1 final asset decision
+
+The original brand-shaped SVG provenance could not be established. GitHub's brand guidance (https://github.com/logos) describes authorized profile-link usage and trademark restrictions. To avoid reliance on an unverified drawing, the V4.1 source replaces it with a simple project-authored geometric external-link arrow. No external icon file or logo is redistributed by the current website. Historical screenshots and transcripts document the earlier V4 design.

@@ -17,10 +17,10 @@ Open `src/index.html` in a browser or run `python3 -m http.server 8000 --directo
 - `src/`: four deployable website files.
 - `docs/`: requirements, privacy, design, testing, review, deployment, reflection and checkpoint records; editable diagrams and evidence.
 - `ai/`: AI exchange records, with incomplete transcripts explicitly identified.
-- `submission/`: final deliverables; do not claim the final tag exists before creating it.
+- `submission/`: submission deliverables.
 
 ## Conventions and acceptance criteria
 Use semantic HTML, UTF-8, separate CSS/JS, centralized translations, safe textContent updates, eight section markers and three language test IDs. See `docs/requirements.csv` for AC-01–AC-14. Preserve menu behavior and 375 px layout. Review public content and evidence before committing. Do not commit passwords, tokens, private data, or hosting credentials.
 
 ## Release status
-Version 4 source and local regression evidence are prepared. Final hosted Contact verification, full AI transcripts, teacher checkpoint evidence, final submission files and tag remain to be completed or explicitly recorded as missing.
+V4 desktop Contact and the GitHub destination are evidenced. V4.1 versions asset URLs to address a suspected stale-resource mobile regression and replaces the unverified logo with a generic external-link symbol. Isolated Chromium testing and hosted evidence are recorded separately. Deployment of V4.1, live mobile retesting, full live audits, and tag creation are outstanding. No individual teacher checkpoint took place.

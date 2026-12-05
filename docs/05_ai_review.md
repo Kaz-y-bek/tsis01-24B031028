@@ -42,3 +42,7 @@ Independent source inspection of the four exported website files after transcrip
 | Licensing | Inline GitHub mark is present; its exact provenance/license has not been established by the supplied Bolt response. | Record as unresolved; verify the source or use a text-only contact link if necessary. |
 
 No new runtime pass counts are claimed by this inspection. The student should verify these observations and decision reasons before submission.
+
+## Final deployment review
+
+The hosted desktop screenshots establish correct V4 Contact rendering in all three languages. The phone screenshots expose a Contact styling and localization discrepancy, consistent with stale assets. Versioned resource URLs address the suspected cause; isolated Chromium testing cannot establish that the hosting cache is resolved. The unverified brand-shaped mark was replaced with a project-authored external-link arrow. These changes preserve the static architecture and approved link. The corrected source still requires deployment and live retest.

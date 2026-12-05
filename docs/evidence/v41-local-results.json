@@ -1,0 +1,89 @@
+{
+  "method": "Isolated Chromium with inlined exported assets and static URL check; actual HTTP navigation was blocked by environment; not a live hosting test",
+  "checks": [
+    {
+      "check": "375-en",
+      "passed": true,
+      "observed": {
+        "prefix": "My GitHub profile:",
+        "display": "inline-flex",
+        "lang": "en",
+        "overflow": false,
+        "href": "https://github.com/Kaz-y-bek",
+        "sections": 8
+      }
+    },
+    {
+      "check": "375-ru",
+      "passed": true,
+      "observed": {
+        "prefix": "Мой профиль на GitHub:",
+        "display": "inline-flex",
+        "lang": "ru",
+        "overflow": false,
+        "href": "https://github.com/Kaz-y-bek",
+        "sections": 8
+      }
+    },
+    {
+      "check": "375-kk",
+      "passed": true,
+      "observed": {
+        "prefix": "Менің GitHub профилім:",
+        "display": "inline-flex",
+        "lang": "kk",
+        "overflow": false,
+        "href": "https://github.com/Kaz-y-bek",
+        "sections": 8
+      }
+    },
+    {
+      "check": "375-asset-version-and-errors",
+      "passed": true,
+      "version_strings_present": true,
+      "errors": []
+    },
+    {
+      "check": "1440-en",
+      "passed": true,
+      "observed": {
+        "prefix": "My GitHub profile:",
+        "display": "inline-flex",
+        "lang": "en",
+        "overflow": false,
+        "href": "https://github.com/Kaz-y-bek",
+        "sections": 8
+      }
+    },
+    {
+      "check": "1440-ru",
+      "passed": true,
+      "observed": {
+        "prefix": "Мой профиль на GitHub:",
+        "display": "inline-flex",
+        "lang": "ru",
+        "overflow": false,
+        "href": "https://github.com/Kaz-y-bek",
+        "sections": 8
+      }
+    },
+    {
+      "check": "1440-kk",
+      "passed": true,
+      "observed": {
+        "prefix": "Менің GitHub профилім:",
+        "display": "inline-flex",
+        "lang": "kk",
+        "overflow": false,
+        "href": "https://github.com/Kaz-y-bek",
+        "sections": 8
+      }
+    },
+    {
+      "check": "1440-asset-version-and-errors",
+      "passed": true,
+      "version_strings_present": true,
+      "errors": []
+    }
+  ]
+}

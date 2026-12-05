@@ -7,7 +7,7 @@ InfinityFree free static hosting and free subdomain; Bolt.new for development; G
 https://kz-portfolio.infinityfreeapp.com/
 
 ## Release tag
-Planned: `v1.0`. Not verified or created by this update.
+Release identifier: `v1.0` (tag creation outstanding).
 
 ## Launch date
 6 December 2026 (Kazakhstan local date, based on student-provided screenshots).
@@ -17,7 +17,7 @@ Planned: `v1.0`. Not verified or created by this update.
 2. Uploaded `index.html`, `styles.css`, `translations.js`, and `app.js` directly into `htdocs`.
 3. Diagnosed a DNS resolution error: Google DNS returned the configured hosting IP while the router returned a different IP. Chrome using Google Secure DNS subsequently displayed the website.
 4. Checked hosted Kazakh, Russian and English desktop pages and browser secure connection indicator.
-5. A peer reported the website opened and worked on mobile internet and Wi-Fi. Contact was identified as incomplete. Version 4 added a GitHub profile link and localized navigation label; the source was tested locally. Student supplied the hosted Contact URL and a screenshot of the intro; final hosted Contact rendering is not yet evidenced.
+5. A peer reported the website opened and worked on mobile internet and Wi-Fi. Contact was identified as incomplete. Version 4 added a GitHub profile link and localized navigation label; the source was tested locally. The student supplied desktop Contact screenshots in all three languages and a GitHub destination screenshot. Mobile screenshots show a rendering and translation discrepancy.
 
 ## Screenshots
 - `evidence/hosted-v3-kk.webp`, `evidence/hosted-v3-ru.webp`, `evidence/hosted-v3-en.webp`: hosted language views before Version 4.
@@ -26,7 +26,15 @@ Planned: `v1.0`. Not verified or created by this update.
 - `evidence/hosted-latest-intro.webp`: latest hosted intro; does not establish Version 4 Contact.
 
 ## Checks on hosted site
-Desktop availability, visible language switching and HTTPS indicator observed in the supplied screenshots. Mobile access on Wi-Fi and mobile data reported by a peer, but individual mobile steps and browser version not recorded. Final Contact activation on hosted site, full live console/network audit, live transfer measurement and final multi-browser testing remain pending.
+Desktop availability, visible language switching and HTTPS indicator observed in the supplied screenshots. Mobile access on Wi-Fi and mobile data reported by a peer, but individual mobile steps and browser version not recorded. Desktop Contact and the GitHub destination are evidenced. Full live console/network audit, live transfer measurement and post-correction mobile testing remain incomplete.
 
 ## Hosting limitations
 DNS propagation/caching initially affected access. Hosting may maintain technical logs or use its own cookies. Static application has no backend, account registration or data collection forms. No guarantee of uptime or universal network availability; no paid plan was used.
+
+## Final hosted observations and cache correction (6 December 2026)
+
+Desktop Chrome in incognito displays the correct Contact text and styled link in EN, RU and KK. The destination screenshot shows the GitHub profile in a separate tab. Phone screenshots over 5G show translated section headings and an open navigation menu; however, the Contact prefix stays English in RU and KK, and the link uses default blue styling. This is consistent with stale CSS and translation resources, but the cache mechanism has not been independently diagnosed.
+
+The V4.1 source correction versions the CSS and both script URLs with `?v=4.1` so that a refreshed HTML document requests the updated assets. The previous brand-shaped SVG is replaced with a simple project-authored external-link arrow to avoid unverified asset provenance. The destination, labels, section markers and layout are unchanged. Isolated Chromium regression and static asset URL checks (8/8) are recorded in `evidence/v41-local-results.json`. Deployment of this correction and live mobile retesting are outstanding.
+
+Evidence: `evidence/hosted-v4-contact-en.webp`, `evidence/hosted-v4-contact-ru.webp`, `evidence/hosted-v4-contact-kk.webp`, `evidence/hosted-v4-github.webp`, `evidence/hosted-v4-mobile-en.webp`, `evidence/hosted-v4-mobile-ru.webp`, `evidence/hosted-v4-mobile-kk.webp`, `evidence/hosted-v4-mobile-menu.webp`. These capture V4 before the cache correction.

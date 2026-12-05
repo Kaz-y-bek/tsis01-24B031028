@@ -1,7 +1,5 @@
 # Reflection (400–600 words)
 
-Draft for student review; personal interpretations should be confirmed or edited by the student before submission.
-
 ## From first prompt to launch
 
 The goal of this project was to build a personal academic portfolio and document its development as a software engineering process rather than simply generate a website. I began by preparing the repository from the course template and defining the audience, scope, requirements, risks and acceptance criteria. The website needed to describe my educational background, subjects, programming skills, interests and future plans in Kazakh, Russian and English. I chose a minimalist dark design and a static architecture because the project did not need a database, account system or contact form. This also made deployment and maintenance more straightforward.
@@ -16,7 +14,7 @@ I uploaded the static files to InfinityFree. The initial DNS error demonstrated 
 
 ## Remaining limitations
 
-The portfolio intentionally does not provide user authentication, database features, analytics or a personal contact form. The website depends on the hosting provider for availability, HTTPS and technical logging. Final hosted Contact evidence, complete AI transcripts, live network measurements and any actual teacher checkpoint feedback must be recorded without inventing results. The existing automated checks provide evidence only for the scenarios that were executed.
+The portfolio intentionally does not provide user authentication, database features, analytics or a personal contact form. The website depends on the hosting provider for availability, HTTPS and technical logging. The hosted desktop Contact views and GitHub destination were documented. Phone screenshots revealed a likely stale-resource problem: the contact prefix did not switch languages and the button styling was absent. A versioned asset-URL correction was prepared; live mobile retesting, network measurements and some transcript details remain limitations. No individual teacher checkpoint took place. The existing automated checks provide evidence only for the scenarios that were executed.
 
 ## Next improvement
 
