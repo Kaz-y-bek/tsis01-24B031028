@@ -1,0 +1,24 @@
+@startuml
+skinparam componentStyle rectangle
+actor Visitor
+node "InfinityFree static hosting" as Host
+package "Browser: static portfolio" {
+  component "Semantic HTML\nindex.html" as UI
+  component "Responsive CSS\nstyles.css" as CSS
+  component "Controller\napp.js" as JS
+  component "Translation dictionary\ntranslations.js" as D
+  component "Navigation and mobile menu" as N
+  component "Language switching and DOM updates" as L
+  component "Eight section anchors and grading markers" as A
+}
+cloud "External GitHub profile\n(if approved)" as G
+Visitor --> Host : HTTPS GET
+Host --> UI : static files
+UI --> CSS
+UI --> JS
+JS --> D
+JS --> N
+JS --> L
+UI --> A
+UI ..> G : HTTPS link
+@enduml

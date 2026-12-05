@@ -1,0 +1,10 @@
+flowchart TB
+    V[Visitor browser] -->|HTTPS GET| H[InfinityFree static hosting]
+    H -->|Static files| UI[Semantic HTML / index.html]
+    UI --> C[Responsive CSS / styles.css]
+    UI --> J[Controller / app.js]
+    J --> D[Translations / translations.js]
+    J --> N[Navigation and mobile menu]
+    J --> L[Language switching and DOM text updates]
+    UI --> A[Eight section anchors and grading markers]
+    UI -. optional approved HTTPS link .-> G[External GitHub profile]

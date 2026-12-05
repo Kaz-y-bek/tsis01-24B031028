@@ -1,0 +1,13 @@
+sequenceDiagram
+    actor V as Visitor
+    participant UI as Portfolio page
+    participant L as Language controller
+    participant D as Translation dictionary
+    V->>UI: Select KK, RU or EN
+    UI->>L: setLanguage(code)
+    L->>D: Read approved locale entries
+    D-->>L: Translated content and labels
+    L->>UI: Update text, title, html lang and selected button
+    UI-->>V: Display selected language
+    V->>UI: Select a section link
+    UI-->>V: Navigate to matching section anchor

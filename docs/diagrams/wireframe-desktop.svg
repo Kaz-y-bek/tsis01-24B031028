@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="title"><title id="title">Desktop low-fidelity portfolio wireframe</title>
+<rect width="1200" height="1010" fill="#f1f3f5"/>
+<text x="30" y="28" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222b36">DESKTOP / LOW-FIDELITY WIREFRAME</text>
+<rect x="30" y="44" width="1140" height="66" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="50" y="81" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#222b36">KZ · Portfolio</text>
+<text x="290" y="80" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#222b36">Home   Education   Subjects   Activities   Projects   Plans   Contact   Privacy</text>
+<rect x="1020" y="62" width="130" height="30" rx="5" fill="#e4e7eb" stroke="#8a929d"/>
+<text x="1033" y="82" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222b36">KK   RU   EN</text>
+<rect x="30" y="126" width="1140" height="180" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="54" y="160" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#222b36">01 / Intro</text>
+<text x="54" y="196" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#222b36">Academic portfolio</text>
+<text x="54" y="222" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#222b36">Short student introduction</text>
+<rect x="54" y="240" width="620" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="54" y="253" width="471.2" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="54" y="270" width="154" height="24" rx="5" fill="#e4e7eb" stroke="#8a929d"/>
+<text x="65" y="286" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">Explore sections</text>
+<rect x="875" y="144" width="264" height="142" rx="5" fill="#e4e7eb" stroke="#8a929d"/>
+<text x="935" y="223" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#222b36">KZ monogram</text>
+<rect x="30" y="323" width="555" height="120" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="45" y="349" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222b36">02 / Education</text>
+<text x="45" y="371" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">University / program / year</text>
+<rect x="45" y="387" width="525" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="45" y="400" width="399.0" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="615" y="323" width="555" height="120" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="630" y="349" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222b36">03 / Subjects</text>
+<text x="630" y="371" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">Six subject entries</text>
+<rect x="630" y="387" width="525" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="630" y="400" width="399.0" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="30" y="459" width="555" height="120" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="45" y="485" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222b36">04 / Activities</text>
+<text x="45" y="507" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">Horse riding</text>
+<rect x="45" y="523" width="525" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="45" y="536" width="399.0" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="615" y="459" width="555" height="120" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="630" y="485" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222b36">05 / Projects and skills</text>
+<text x="630" y="507" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">Python / C++ / HTML</text>
+<rect x="630" y="523" width="525" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="630" y="536" width="399.0" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="30" y="595" width="555" height="120" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="45" y="621" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222b36">06 / Future plans</text>
+<text x="45" y="643" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">Chinese language / master’s</text>
+<rect x="45" y="659" width="525" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="45" y="672" width="399.0" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="615" y="595" width="555" height="120" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="630" y="621" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222b36">07 / Contact</text>
+<text x="630" y="643" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">Approved link or fallback</text>
+<rect x="630" y="659" width="525" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="630" y="672" width="399.0" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="30" y="731" width="1140" height="120" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="45" y="757" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#222b36">08 / Privacy</text>
+<text x="45" y="779" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222b36">Data-use statement and external-link notice</text>
+<rect x="45" y="795" width="1110" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="45" y="808" width="843.6" height="5" rx="2" fill="#d5d9de" stroke="#d5d9de"/>
+<rect x="30" y="867" width="1140" height="65" rx="5" fill="#ffffff" stroke="#8a929d"/>
+<text x="54" y="905" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#222b36">Footer / academic portfolio</text>
+<text x="30" y="972" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#222b36">Navigation anchors • Three visible language buttons • Responsive content cards</text>
+</svg>
