@@ -1,1 +1,41 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitors can switch among Kazakh, Russian and English; all visible interface and content text, page title and HTML lang update.",high,1
+FR-02,FR,,"The intro and education sections present a truthful introduction, university, major, year and privacy-safe previous secondary education.",high,1
+FR-03,FR,,The subjects section presents selected completed subjects with accurate short descriptions.,high,1
+FR-04,FR,,The activities section presents the stated hobby and only verified extracurricular activities or achievements.,high,1
+FR-05,FR,,"The projects section presents verified skills and, if approved, genuine academic projects or other evidence of skills.",high,1
+FR-06,FR,,The plans section describes future Chinese language study and the goal of pursuing a master’s degree in China.,high,1
+FR-07,FR,,The contact section provides an approved professional GitHub link without publishing private contact details.,high,1
+FR-08,FR,,The privacy section explains the public information policy and absence of application-level personal data collection.,high,1
+FR-09,FR,,Visitors can reach all eight required sections through accessible navigation; any mobile menu is usable.,high,1
+FR-10,FR,,The page exposes the prescribed language-button and content-section test markers and correct document metadata.,high,1
+NFR-01,NFR,,"Responsiveness: at 375 CSS pixels and at desktop width the layout is readable, with no horizontal page scrolling or clipped controls.",high,2
+NFR-02,NFR,,Usability: navigation and language controls are consistently labeled; each destination is reachable in no more than two interactions from the navigation.,high,2
+NFR-03,NFR,,"Accessibility: all interactive controls are keyboard-operable with visible focus, meaningful names, and readable contrast; all images have alt attributes.",high,2
+NFR-04,NFR,,"Privacy: no public phone number, home address, private identifiers, grades, documents, private photos, or unnecessary personal details; no application-level tracking or contact form.",high,2
+NFR-05,NFR,,"Security: production site, public links and loaded assets use HTTPS; no embedded credentials, secrets, unsafe HTML injection or unauthorized data collection.",high,2
+NFR-06,NFR,,"Performance: no external runtime dependencies; total first-load website assets target <= 500 KB, excluding browser cache; verify from deployed assets or network log.",medium,2
+NFR-07,NFR,,"Maintainability: separate HTML, CSS and JS; centralized translation dictionary; consistent IDs; README and AGENTS document run instructions and conventions.",high,2
+NFR-08,NFR,,"Reliability: all required sections, language controls and internal navigation operate without uncaught browser errors; no missing assets or broken links in the release.",high,2
+US-01,US,FR-01,"As a multilingual visitor, I want to select my preferred language so I can understand the entire website.",high,1
+AC-01,AC,US-01,"Given the page, when I select KK, RU and EN in turn, then all visible labels and content, title and html lang match the selected language.",high,1
+AC-02,AC,US-01,"Given the page at 375 px, when I use the language controls, then the three required test IDs are present and the controls remain usable.",high,1
+US-02,US,FR-02,"As an academic visitor, I want to read the introduction, education and selected subjects so I can understand the owner’s learning background.",high,1
+AC-03,AC,US-02,"Given the page, when I visit intro and education, then the approved introduction, university, program, year and privacy-safe previous education are visible.",high,1
+AC-04,AC,US-02,"Given the subjects section, when I read its entries, then all approved subjects have accurate short descriptions in the selected language.",high,1
+US-03,US,FR-04,"As a visitor, I want to explore interests, skills and future goals so I can learn about the owner beyond coursework.",high,1
+AC-05,AC,US-03,"Given the activities, projects and plans sections, when I browse them, then the stated hobby, approved skills or verified work and the stated future study goals appear without invented achievements.",high,1
+US-04,US,FR-07,"As a visitor, I want a privacy-safe professional link so I can discover the owner’s public work without seeing private information.",high,1
+AC-06,AC,US-04,"Given the contact section, when I activate the approved GitHub link, then it opens the intended HTTPS destination.",high,1
+AC-07,AC,US-04,"Given the privacy section and public site, when I review the visible content, then a clear privacy statement is present and no disallowed private data or application contact form is exposed.",high,1
+US-05,US,FR-09,"As a mobile visitor, I want usable navigation and readable sections so I can browse on my phone.",high,2
+AC-08,AC,US-05,"Given viewport widths of 375 and 1440 CSS pixels, when I navigate to every required section, then all eight destinations work, controls are readable, and the document does not overflow horizontally.",high,2
+US-06,US,NFR-03,"As a keyboard user, I want accessible controls so I can navigate without a mouse.",high,2
+AC-09,AC,US-06,"Given the page, when I use Tab and Enter or Space where appropriate, then navigation and language controls are reachable, visibly focused and correctly activated; images have alt attributes and main text contrast meets WCAG AA targets.",high,2
+US-07,US,NFR-05,"As a cautious visitor, I want the site to be safe and stable so I can browse without insecure resources or errors.",high,2
+AC-10,AC,US-07,"Given the published HTTPS site, when I inspect its resources, links and browser console, then no insecure assets, missing resources, broken links or uncaught errors are observed.",high,2
+AC-11,AC,US-07,"Given the public source and site, when I inspect the tracked files and rendering paths, then no credentials, secrets or unsafe dynamic HTML injection are found.",high,2
+US-08,US,NFR-07,"As a maintainer, I want a small well-structured codebase so I can update the site and translations reliably.",high,2
+AC-12,AC,US-08,"Given the source tree, when I inspect the files and README, then HTML, CSS and JS are separated, translations are centralized and local run instructions and conventions are documented.",high,2
+AC-13,AC,US-08,"Given the deployed site, when I measure first-load website assets, then the total is at most 500 KB under the defined measurement scope.",high,2
+AC-14,AC,US-08,"Given the page source, when I check document metadata and automated grading hooks, then the UTF-8 and viewport meta tags, meaningful title, all eight data-section values and three language data-testid values are present; a mobile menu, if used for languages, has data-testid=menu.",high,2
