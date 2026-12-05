@@ -1,4 +1,4 @@
 URL: https://kz-portfolio.infinityfreeapp.com/
 Commit: v1.0
 Test credentials: not required
-Known limitations: static site, hosting-dependent availability, incomplete AI transcript details, full live performance/resource and second-engine checks; targeted mobile Contact retest passed.
+Known limitations: static site; hosting-dependent availability and DNS caching; limited browser/security test scope; incomplete AI transcript details; no individual teacher checkpoints.

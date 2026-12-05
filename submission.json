@@ -14,9 +14,9 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Static portfolio without backend, authentication or contact form.",
+    "Static portfolio without backend, authentication or contact form; full content requires JavaScript.",
     "Availability depends on free hosting and DNS caching.",
-    "Live performance, full second-engine and repository history security checks incomplete.",
+    "Browser and secret scans limited to documented scenarios and patterns.",
     "Individual teacher supervision checkpoints were not conducted.",
     "Some AI action details were not available in the supplied transcripts."
   ]

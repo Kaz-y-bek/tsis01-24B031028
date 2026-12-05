@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-**Scope:** Bolt Version 3 export; checks performed on 6 December 2026 (Kazakhstan local date). Not a final release or teacher checkpoint.
+**Historical baseline:** Bolt Version 3 export; checks performed on 6 December 2026 (Kazakhstan local date). Not a final release or teacher checkpoint.
 
 ## Automated checks
 
@@ -19,14 +19,14 @@ The CSV uses the prescribed PASS/FAIL vocabulary. Rows explicitly marked NOT EXE
 | AC-03 | T-03 | PASS (tested scope) |
 | AC-04 | T-04 | PASS (tested scope) |
 | AC-05 | T-05 | PASS (tested scope) |
-| AC-06 | T-06 | Unmet / partial; see CSV |
+| AC-06 | T-06 | PASS (tested scope) |
 | AC-07 | T-07 | PASS (tested scope) |
 | AC-08 | T-08, T-09, T-17 | PASS (tested scope) |
-| AC-09 | T-10, T-11 | Unmet / partial; see CSV |
-| AC-10 | T-12 | Unmet / partial; see CSV |
+| AC-09 | T-10, T-11 | PASS (tested scope) |
+| AC-10 | T-12 | PASS (tested scope) |
 | AC-11 | T-13 | PASS (tested scope) |
 | AC-12 | T-14 | PASS (tested scope) |
-| AC-13 | T-15 | Unmet / partial; see CSV |
+| AC-13 | T-15 | PASS (measured scope) |
 | AC-14 | T-16 | PASS (tested scope) |
 
 ## Manual user testing
@@ -67,4 +67,12 @@ Hosted desktop language views and a secure-connection indicator were observed be
 
 ## Hosted V4 observations and V4.1 correction
 
-Desktop EN/RU/KK Contact rendering and GitHub destination are evidenced. The phone displayed all three languages in the surrounding sections and opened the mobile menu, but Contact retained an English prefix in RU/KK and an unstyled link. This is an observed live regression (not merely an unexecuted check). Stale CSS and translations are suspected. V4.1 changes asset URLs to include a version query and replaces the unverified logo with an original external-link symbol. Isolated Chromium checks are separate from hosted retesting; the corrected live version was subsequently retested by the student: KK screenshot confirms the styled localized Contact, and the student reported that KK, RU, EN and the link work. See `evidence/hosted-v41-mobile-kk.webp` and `evidence/hosted-v41-retest.txt`. T-21 passed the targeted retest; full live audits remain incomplete. See `evidence/v41-local-results.json` and the hosted V4 screenshots listed in `06_deployment.md`.
+Desktop EN/RU/KK Contact rendering and GitHub destination are evidenced. The phone displayed all three languages in the surrounding sections and opened the mobile menu, but Contact retained an English prefix in RU/KK and an unstyled link. This is an observed live regression (not merely an unexecuted check). Stale CSS and translations are suspected. V4.1 changes asset URLs to include a version query and replaces the unverified logo with an original external-link symbol. Isolated Chromium checks are separate from hosted retesting; the corrected live version was subsequently retested by the student: KK screenshot confirms the styled localized Contact, and the student reported that KK, RU, EN and the link work. See `evidence/hosted-v41-mobile-kk.webp` and `evidence/hosted-v41-retest.txt`. T-21 passed the targeted retest. See the subsequent audit below. See `evidence/v41-local-results.json` and the hosted V4 screenshots listed in `06_deployment.md`.
+
+## Final hosted and repository verification (6 December 2026)
+
+Chrome Lighthouse: Performance 100, Accessibility 100, Best Practices 100 and SEO 90, with a starting-URL redirect warning. Chrome Network (All, Disable cache) initially exposed a missing favicon. After deployment of the project-authored `favicon.ico`, all five visible requests returned HTTP 200, with 21.4 KB transferred, 37.1 KB resource size and a 1.11 s Finish time. T-15 passes the 500 KB threshold. The network and essential GitHub link checks passed. A subsequent live Chrome Console screenshot showed an empty message area with default levels selected and “No issues”. T-12 / AC-10 passes within this observed load and the documented network/link scenarios. Earlier isolated Chromium pageerror observations remain separate evidence.
+
+Safari first showed the hosting DNS error. After the student adjusted the resolver, the hosted KK, RU and EN screenshots confirmed desktop rendering. The student also reported successful navigation, mobile menu and GitHub link checks. T-19 passes these manual scenarios, not a complete automated compatibility suite.
+
+A Git patch-history pattern scan returned no matches for the selected common secret formats. This supplements T-13; it is not a comprehensive audit of binary files, untracked files or arbitrary credentials. See `evidence/final-audits.txt` and `evidence/audit-*.webp` for the actual observations. Current CSV: 21 PASS, 0 FAIL in the documented test scope. See `evidence/audit-console.webp` for the live Console observation.

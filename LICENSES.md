@@ -23,3 +23,9 @@ No photos, certificates, external illustrations, icon packs, custom webfonts or 
 ## V4.1 final asset decision
 
 The original brand-shaped SVG provenance could not be established. GitHub's brand guidance (https://github.com/logos) describes authorized profile-link usage and trademark restrictions. To avoid reliance on an unverified drawing, the V4.1 source replaces it with a simple project-authored geometric external-link arrow. No external icon file or logo is redistributed by the current website. Historical screenshots and transcripts document the earlier V4 design.
+
+## Final favicon
+
+| Item | Source | Owner / attribution | License / use |
+|---|---|---|---|
+| `src/favicon.ico` | Original KZ monogram generated for this project with ChatGPT assistance | Project asset; AI-assisted | No third-party icon source reused or external license asserted; included for this academic project |

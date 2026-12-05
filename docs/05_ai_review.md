@@ -27,7 +27,7 @@ Initial exact prompt and initial usable source are in docs/evidence. The exchang
 
 ## Version 4 follow-up
 
-Student explicitly supplied and approved the public GitHub profile URL for Contact. Bolt added the localized link and navigation accessible label, retaining all eight sections and the privacy statement. Independent V4 local browser regression returned 40/40 successful observations, including all localized nav labels and Contact attributes. R-06: accepted — add approved HTTPS contact link instead of private contact data; evidence `src/index.html`, `src/translations.js`, `evidence/v4-browser-results.json`. R-07: accepted — localize navigation accessible name; evidence `src/index.html`, `evidence/v4-browser-results.json`. The original five review decisions above remain as historical review. Final live testing and teacher feedback remain partly unresolved. The transcript scope and limitations are recorded above. No teacher approval is claimed.
+Student explicitly supplied and approved the public GitHub profile URL for Contact. Bolt added the localized link and navigation accessible label, retaining all eight sections and the privacy statement. Independent V4 local browser regression returned 40/40 successful observations, including all localized nav labels and Contact attributes. R-06: accepted — add approved HTTPS contact link instead of private contact data; evidence `src/index.html`, `src/translations.js`, `evidence/v4-browser-results.json`. R-07: accepted — localize navigation accessible name; evidence `src/index.html`, `evidence/v4-browser-results.json`. The original five review decisions above remain as historical review. Subsequent hosted testing is recorded in the final audit; individual teacher feedback was not received. The transcript scope and limitations are recorded above. No teacher approval is claimed.
 
 ## Final source inspection (Version 4)
 
@@ -46,3 +46,7 @@ No new runtime pass counts are claimed by this inspection. The student should ve
 ## Final deployment review
 
 The hosted desktop screenshots establish correct V4 Contact rendering in all three languages. The phone screenshots expose a Contact styling and localization discrepancy, consistent with stale assets. Versioned resource URLs address the suspected cause; isolated Chromium testing cannot establish that the hosting cache is resolved. The unverified brand-shaped mark was replaced with a project-authored external-link arrow. These changes preserve the static architecture and approved link. The corrected source was deployed. The student confirmed all three languages and the link work on mobile; the Kazakh screenshot shows the corrected appearance. See `evidence/hosted-v41-retest.txt`. This does not establish a complete live audit.
+
+## Final verification follow-up
+
+Lighthouse and Network evidence, Safari manual checks, and the limited Git history scan are documented in `evidence/final-audits.txt`. The missing favicon was corrected with a project-specific KZ icon. The final live Chrome Console observation showed no visible messages or issues; the limited scope of the secret scan remains explicit.
