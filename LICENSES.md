@@ -1,4 +1,14 @@
 # Sources and licenses
 
+Status: asset register for the planned content baseline. No third-party media or code component has been selected for the website at this stage. Update this register when implementation introduces assets or dependencies.
+
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
+| Portfolio biographical facts | Student-provided information | Student | Publication limited to student-approved information; not a third-party asset license |
+| Portfolio text and translations | Original draft prepared with AI assistance from student-provided facts | Student / AI-assisted project text | No external text license claimed; review before publication |
+| System font stack | Fonts available in the visitor's operating system | Respective font owners | No font files redistributed |
+| Original CSS visual elements | Planned project-authored CSS | Project author | No third-party assets reused; project code license not yet selected |
+| GitHub contact link (proposed) | Student's public GitHub profile, pending approval | Profile owner / GitHub platform | Link only; no GitHub logo or artwork redistributed |
+| Course repository template | Instructor-provided TSIS 01 template | Course material owner | Course-provided for this assignment; no broader redistribution license asserted |
+
+No photos, certificates, external illustrations, icon packs, custom webfonts or third-party UI components are planned. If introduced later, record the exact source URL, owner, license and any required permission or attribution before publication. The final register must reflect actual files, not just this plan.
