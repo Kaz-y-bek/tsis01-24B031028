@@ -97,5 +97,21 @@
     });
   });
 
+  window.addEventListener("scroll", function () {
+    if (menuButton.getAttribute("aria-expanded") === "true") {
+      closeMenu();
+    }
+  }, { passive: true });
+
+  function syncDesktopNav() {
+    if (window.innerWidth >= 720) {
+      navList.hidden = false;
+      menuButton.setAttribute("aria-expanded", "false");
+      syncMenuLabel();
+    }
+  }
+  window.addEventListener("resize", syncDesktopNav);
+
   setLang(DEFAULT_LANG);
+  syncDesktopNav();
 })();

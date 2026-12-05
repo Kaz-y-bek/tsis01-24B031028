@@ -19,6 +19,7 @@ const I18N = {
     "ui.projectLink": "GitHub profile",
     "ui.footer": "Academic portfolio",
     "intro.heading": "About me",
+    "intro.name": "Kazybek Zhaisanbay",
     "intro.text":
       "I am a third-year student at KBTU, studying Computer Systems and Software and developing my programming skills.",
     "education.heading": "Education",
@@ -62,6 +63,7 @@ const I18N = {
     "ui.projectLink": "Профиль GitHub",
     "ui.footer": "Учебное портфолио",
     "intro.heading": "Обо мне",
+    "intro.name": "Жайсанбай Казыбек",
     "intro.text":
       "Я студент третьего курса КБТУ. Обучаюсь по образовательной программе «Вычислительная техника и программное обеспечение» и развиваю навыки программирования.",
     "education.heading": "Образование",
@@ -105,6 +107,7 @@ const I18N = {
     "ui.projectLink": "GitHub профилі",
     "ui.footer": "Оқу портфолиосы",
     "intro.heading": "Мен туралы",
+    "intro.name": "Жайсанбай Қазыбек",
     "intro.text":
       "Мен KBTU университетінің үшінші курс студентімін. «Есептеу техникасы және бағдарламалық қамтамасыз ету» білім беру бағдарламасы бойынша оқимын және бағдарламалау дағдыларымды дамытып жүрмін.",
     "education.heading": "Білім",

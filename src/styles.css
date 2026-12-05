@@ -28,6 +28,19 @@ body {
   color: var(--text);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+html,
+body {
+  max-width: 100%;
+}
+
+p,
+h1,
+h2,
+li {
+  overflow-wrap: break-word;
 }
 
 /* Skip link */
@@ -88,6 +101,7 @@ body {
   flex: 1;
   display: flex;
   justify-content: flex-end;
+  min-width: 0;
 }
 
 .menu-toggle {
@@ -118,6 +132,7 @@ body {
 .lang-switch {
   display: flex;
   gap: 4px;
+  flex-shrink: 0;
 }
 
 .lang-switch button {
@@ -164,6 +179,7 @@ main {
   border-radius: var(--radius);
   padding: calc(var(--space) * 5) calc(var(--space) * 4);
   scroll-margin-top: 80px;
+  min-width: 0;
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 .card:hover {
@@ -179,6 +195,37 @@ h2 {
 
 h1 {
   font-size: 2rem;
+}
+
+/* Hero (intro) */
+.hero {
+  padding: calc(var(--space) * 7) calc(var(--space) * 4);
+  background: linear-gradient(160deg, var(--bg-elevated) 0%, var(--bg-card) 60%);
+  border-top: 2px solid var(--accent);
+}
+
+.hero-eyebrow {
+  color: var(--accent);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: calc(var(--space) * 1.5);
+}
+
+.hero-name {
+  font-size: 2.375rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: calc(var(--space) * 2);
+}
+
+.hero p:last-child {
+  color: var(--text-muted);
+  font-size: 1.0625rem;
+  max-width: 56ch;
 }
 
 h2 {
@@ -231,13 +278,23 @@ li::before {
   .card--wide {
     grid-column: 1 / -1;
   }
-  h1 {
-    font-size: 2.25rem;
+  h1,
+  .hero-name {
+    font-size: 2.75rem;
+  }
+
+  .hero {
+    padding: calc(var(--space) * 8) calc(var(--space) * 5);
   }
 }
 
 /* Mobile menu */
 @media (max-width: 719px) {
+  .site-header {
+    padding: calc(var(--space) * 2) calc(var(--space) * 2);
+    gap: calc(var(--space) * 1.5);
+  }
+
   .menu-toggle {
     display: inline-block;
     background: transparent;
@@ -247,6 +304,10 @@ li::before {
     border-radius: var(--radius);
     font-size: 0.9375rem;
     cursor: pointer;
+  }
+
+  .nav-links[hidden] {
+    display: none;
   }
 
   .nav-links {
