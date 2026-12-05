@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KZ — Academic portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="monogram" href="#intro" aria-label="KZ">KZ</a>
+
+    <nav class="site-nav" aria-label="Main navigation" data-testid="nav">
+      <button
+        class="menu-toggle"
+        type="button"
+        data-testid="menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        data-i18n="ui.menu"
+      >Menu</button>
+
+      <ul class="nav-links" id="nav-links" hidden>
+        <li><a href="#intro" data-i18n="nav.home">Home</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+        <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+      </ul>
+    </nav>
+
+    <div class="lang-switch" role="group" aria-label="Select language" data-i18n-aria="ui.languageSelector">
+      <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+      <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="true" class="active">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="intro" data-section="intro" class="card card--wide">
+      <h1 data-i18n="intro.heading">About me</h1>
+      <p data-i18n="intro.text"></p>
+    </section>
+
+    <section id="education" data-section="education" class="card">
+      <h2 data-i18n="education.heading">Education</h2>
+      <p data-i18n="education.text"></p>
+    </section>
+
+    <section id="subjects" data-section="subjects" class="card">
+      <h2 data-i18n="subjects.heading">Completed subjects</h2>
+      <ul>
+        <li data-i18n="subjects.1"></li>
+        <li data-i18n="subjects.2"></li>
+        <li data-i18n="subjects.3"></li>
+        <li data-i18n="subjects.4"></li>
+        <li data-i18n="subjects.5"></li>
+        <li data-i18n="subjects.6"></li>
+      </ul>
+    </section>
+
+    <section id="activities" data-section="activities" class="card">
+      <h2 data-i18n="activities.heading">Activities and interests</h2>
+      <p data-i18n="activities.text"></p>
+    </section>
+
+    <section id="projects" data-section="projects" class="card">
+      <h2 data-i18n="projects.heading">Projects and skills</h2>
+      <p data-i18n="projects.text"></p>
+    </section>
+
+    <section id="plans" data-section="plans" class="card">
+      <h2 data-i18n="plans.heading">Future plans</h2>
+      <p data-i18n="plans.text"></p>
+    </section>
+
+    <section id="contact" data-section="contact" class="card">
+      <h2 data-i18n="contact.heading">Contact</h2>
+      <p data-i18n="contact.fallback">A contact link has not been published yet.</p>
+    </section>
+
+    <section id="privacy" data-section="privacy" class="card card--wide">
+      <h2 data-i18n="privacy.heading">Privacy</h2>
+      <p data-i18n="privacy.text"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-i18n="ui.footer">Academic portfolio</span> · KZ</p>
+  </footer>
+
+  <script src="translations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
